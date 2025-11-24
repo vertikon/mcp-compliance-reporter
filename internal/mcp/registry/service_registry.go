@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-compliance-reporter/pkg/logger"
 	"go.uber.org/zap"
 )
 
